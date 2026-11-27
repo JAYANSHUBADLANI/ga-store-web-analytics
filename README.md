@@ -15,7 +15,7 @@ of actions. Deliverables are an Excel KPI workbook and a 12-slide insights deck.
    Taken out, the store's real customer conversion rate is **0.76%**, not the 1.27% the unfiltered data shows.
 2. **Mobile browses but does not buy.** Mobile is 25.0% of customer sessions and 5.4% of revenue.
    Mobile visitors view as many pages as desktop visitors and bounce no more often, yet convert **2.2x** less.
-3. **The autumn 2016 traffic spike was YouTube, and it sold nothing.** Social reached 57,218 sessions
+3. **The autumn 2016 traffic spike was YouTube, and it sold almost nothing.** Social reached 57,218 sessions
    in November 2016; YouTube sent 212,602 sessions over the year and 11 purchases.
 4. **Return visits carry the business.** Returning visitors are 19.5% of sessions and **73.0%** of revenue.
 5. **Direct and organic search earn the money.** Direct is 17.1% of sessions and 47.0% of revenue.
@@ -166,6 +166,10 @@ pytest -q ../tests
 `newtrain.csv` is the competition's `train.csv` with its JSON columns flattened (same 903,653
 sessions). `run_all.py` rebuilds the parquet file, every table and figure, the Excel workbook, the deck
 and this README from `reports/README_template.md`.
+
+The workbook is written with openpyxl, which stores formulas but not their results, so a freshly built
+file shows empty cells in previews (Quick Look, phone, Drive) until a spreadsheet app recalculates it.
+The committed copy was opened and saved once in Excel so the values are stored. Do the same after a rebuild.
 
 ## Limits
 

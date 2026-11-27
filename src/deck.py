@@ -139,7 +139,7 @@ def build() -> Path:
                       f"Display shows ${ch['Display']['revenue_per_session']:.2f} per session, but one order is {pct(od['display_largest_order_share'])} of its revenue. Too thin to act on yet.",
                   ], 5)
 
-    picture_slide(prs, "The autumn 2016 traffic spike was YouTube, and it did not sell",
+    picture_slide(prs, "The autumn 2016 traffic spike was YouTube, and it sold almost nothing",
                   "Monthly customer sessions with social highlighted, and customer revenue", "monthly_trend.png", [
                       f"Social sessions peaked at {so['peak_sessions']:,.0f} in {so['peak_month']} and averaged {so['may_jul_2017_avg']:,.0f} a month in May to Jul 2017.",
                       f"YouTube was {pct(so['youtube_share_of_social'])} of social sessions: {so['youtube_sessions']:,.0f} sessions, {so['youtube_conversions']:.0f} purchases.",
